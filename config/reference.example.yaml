@@ -1,0 +1,8 @@
+genome_build: GRCh38
+fasta_path: /path/to/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna
+gtf_path: /path/to/gencode.v49.annotation.gtf
+annotation_source: GENCODE
+annotation_release: v49
+contig_style: UCSC_chr_prefix
+transcript_id_attribute: transcript_id
+gene_id_attribute: gene_id

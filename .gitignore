@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+
+# Large or private inputs and generated intermediates
+*.bam
+*.bai
+*.rds
+*.pkl
+*.joblib
+*.fastq
+*.fastq.gz
+*.fasta.gz
+*.fa.gz
+tmp/
+logs/
+tables/raw/
+tables/standardized/*.tsv.gz
