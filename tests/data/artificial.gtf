@@ -1,0 +1,20 @@
+##gtf-version 3
+chrT	test	gene	1	10	.	+	.	gene_id "GENE1.1"; gene_name "single"; gene_type "protein_coding";
+chrT	test	transcript	1	10	.	+	.	gene_id "GENE1.1"; transcript_id "TX1.1"; gene_name "single"; transcript_type "protein_coding";
+chrT	test	exon	1	10	.	+	.	gene_id "GENE1.1"; transcript_id "TX1.1"; exon_number "1";
+chrT	test	gene	20	90	.	+	.	gene_id "GENE2.1"; gene_name "multi"; gene_type "protein_coding";
+chrT	test	transcript	20	79	.	+	.	gene_id "GENE2.1"; transcript_id "TX2A.1"; gene_name "multi"; transcript_type "protein_coding";
+chrT	test	exon	20	29	.	+	.	gene_id "GENE2.1"; transcript_id "TX2A.1"; exon_number "1";
+chrT	test	exon	40	49	.	+	.	gene_id "GENE2.1"; transcript_id "TX2A.1"; exon_number "2";
+chrT	test	exon	70	79	.	+	.	gene_id "GENE2.1"; transcript_id "TX2A.1"; exon_number "3";
+chrT	test	CDS	22	29	.	+	0	gene_id "GENE2.1"; transcript_id "TX2A.1";
+chrT	test	CDS	40	47	.	+	0	gene_id "GENE2.1"; transcript_id "TX2A.1";
+chrT	test	five_prime_utr	20	21	.	+	.	gene_id "GENE2.1"; transcript_id "TX2A.1";
+chrT	test	three_prime_utr	48	49	.	+	.	gene_id "GENE2.1"; transcript_id "TX2A.1";
+chrT	test	transcript	20	84	.	+	.	gene_id "GENE2.1"; transcript_id "TX2B.1"; gene_name "multi"; transcript_type "protein_coding";
+chrT	test	exon	20	29	.	+	.	gene_id "GENE2.1"; transcript_id "TX2B.1"; exon_number "1";
+chrT	test	exon	40	49	.	+	.	gene_id "GENE2.1"; transcript_id "TX2B.1"; exon_number "2";
+chrT	test	exon	75	84	.	+	.	gene_id "GENE2.1"; transcript_id "TX2B.1"; exon_number "3";
+chrT	test	transcript	22	79	.	+	.	gene_id "GENE2.1"; transcript_id "TX2C.1"; gene_name "multi"; transcript_type "lncRNA";
+chrT	test	exon	22	49	.	+	.	gene_id "GENE2.1"; transcript_id "TX2C.1"; exon_number "1";
+chrT	test	exon	70	79	.	+	.	gene_id "GENE2.1"; transcript_id "TX2C.1"; exon_number "2";
